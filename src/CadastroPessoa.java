@@ -55,7 +55,7 @@ class Pessoa {
     }
 }
 
-public class Main {
+public class CadastroPessoa {
 
     public static void main(String[] args) {
 
